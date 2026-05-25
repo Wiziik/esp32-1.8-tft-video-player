@@ -1,0 +1,11 @@
+# Build output
+build/
+
+# Generated video assets
+frames/
+data/
+*.mjr
+littlefs.bin
+
+# OS
+.DS_Store
